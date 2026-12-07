@@ -19,7 +19,7 @@
   <a href="https://www.linkedin.com/in/mingma-moktan" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://dm3339.pythonanywhere.com/about/" target="_blank">
+  <a href="https://mingmamoktan.com/about/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Portfolio Website" />
   </a>
 </p>
